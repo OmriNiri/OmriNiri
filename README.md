@@ -15,3 +15,4 @@ TypeScript · NestJS · Angular · PostgreSQL · Distributed systems
 BSc Computer Science, Reichman University. Exchange semester at ZHAW Winterthur.
 
 📫 Find me on [LinkedIn](https://www.linkedin.com/in/omri-niri-620643231/)
+🌐 See my work at [omriniri.github.io](https://omriniri.github.io/)
